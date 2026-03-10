@@ -1,0 +1,175 @@
+.colorh1{
+  color:white;
+}
+
+.ensavoirplus{
+  box-shadow:0 0 10px darkblue;
+  margin-bottom :20px;
+}
+.titre{
+  text-decoration:overline darkblue;
+}
+.infoplus{
+  width :800px ;
+  padding :10px;
+  padding-bottom:5px;
+  padding-top:2px;
+  border-radius: 10px;
+  box-shadow:0 0 20px darkblue ;
+  margin-left :auto;
+  margin-right :auto;
+  margin-top:20px ;
+}
+.ensavoirplus{
+  background-color:white;
+  color:dark;
+  padding: 8px;
+  cursor:pointer;
+} 
+.lines{
+  text-decoration :overline lightgray;
+}
+body{
+
+font-family: Arial;
+margin:0;
+background:#f2f2f2;
+text-align:center;
+
+}
+
+
+header{
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+background:#2b5fa7;
+color:white;
+padding:5px;
+
+}
+
+
+nav a{
+
+color:white;
+margin:10px;
+text-decoration:none;
+font-weight:bold;
+
+}
+
+
+.hero{
+
+background:linear-gradient(#6ea4e3,#b9d4ff);
+padding:50px;
+
+}
+
+
+.photo{
+
+width:150px;
+border-radius:50%;
+box-shadow:0 0 20px darkblue;
+
+}
+
+
+button{
+
+background:#2b5fa7;
+color:white;
+border:none;
+padding:10px 20px;
+border-radius:5px;
+
+}
+
+
+.apropos{
+
+padding:40px;
+background:white;
+
+}
+
+
+.projets{
+
+padding:40px;
+
+}
+
+
+.cards{
+
+display:flex;
+justify-content:center;
+gap:20px;
+
+}
+
+
+.card{
+
+background:white;
+padding:20px;
+width:200px;
+border-radius:10px;
+box-shadow:0 0 10px darkblue;
+margin-bottom: 20px ;
+
+}
+
+
+.contact{
+
+background:#2b5fa7;
+color:white;
+padding:40px;
+
+}
+
+
+input, textarea{
+
+display:block;
+margin:10px auto;
+padding:10px;
+padding-top:10px;
+padding-bottom:10px;
+width:250px;
+box-shadow:0 0 40px darkblue;
+border-radius:10px;
+
+}
+
+
+footer{
+
+background:#1c3c6b;
+color:white;
+padding:15px;
+
+}
+.mere{
+  display:flex;
+  justify-content:center;
+  gap:10px ;
+}
+.fille{
+  
+background:dark;
+padding:20px;
+padding-top:10px;
+padding-bottom :10px;
+width:200px;
+border-radius:10px;
+box-shadow:0 0 10px darkblue;
+width :90px;
+
+}
